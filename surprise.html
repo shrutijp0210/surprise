@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Your Surprise 💖</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: black;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+h1 {
+    margin-top: 20%;
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.heart {
+    position: absolute;
+    color: pink;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<h1> To My Love of the life 💘</h1>
+
+<p>
+From the moment you came into my life,
+everything started feeling softer, warmer,
+and more meaningful. you make my world brighter 
+just by being in it 💖💗
+I don’t know what I did to deserve you,  
+but I’m so grateful I get to love you.  
+You are my peace, my chaos, my comfort,  
+and my forever Valentine. I LOVE YOU 💕
+</p>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>

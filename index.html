@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Valentine 💘</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    margin-top: 15%;
+}
+
+button {
+    padding: 15px 30px;
+    margin: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes {
+    background-color: white;
+    color: #ff4b7d;
+}
+
+.no {
+    background-color: #ff4b7d;
+    color: white;
+    position: relative;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#message, #nextBtn {
+    display: none;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Will You Be My Valentine? 💘</h1>
+    <button class="yes" onclick="yesClicked()">YES 😍</button>
+    <button class="no" onmouseover="moveButton()">No 🙃</button>
+
+    <div id="message">
+        <h2>I knew it 😌💕</h2>
+        <p>You are my favorite person in the entire universe.</p>
+        <p>Happy Valentine's Day, my love 💖</p>
+    </div>
+
+    <button id="nextBtn" onclick="goNext()">Click for your surprise 💝</button>
+</div>
+
+<script>
+function yesClicked() {
+    document.getElementById("message").style.display = "block";
+    document.getElementById("nextBtn").style.display = "inline-block";
+}
+
+function moveButton() {
+    var button = document.querySelector(".no");
+    button.style.position = "absolute";
+    button.style.left = Math.random() * (window.innerWidth - 100) + "px";
+    button.style.top = Math.random() * (window.innerHeight - 50) + "px";
+}
+
+function goNext() {
+    window.location.href = "surprise.html";
+}
+</script>
+
+</body>
+</html>
